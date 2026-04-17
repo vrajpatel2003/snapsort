@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B309AAB12F92DFBF0033EA82 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = B309AAB02F92DFB30033EA82 /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B35E68252F91778900FF8ABA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,6 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		B309AAB02F92DFB30033EA82 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		B35E68172F91778600FF8ABA /* SnapSort.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnapSort.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B35E68242F91778900FF8ABA /* SnapSortTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SnapSortTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B35E682E2F91778A00FF8ABA /* SnapSortUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SnapSortUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -75,6 +80,7 @@
 		B35E680E2F91778600FF8ABA = {
 			isa = PBXGroup;
 			children = (
+				B309AAB02F92DFB30033EA82 /* .gitignore */,
 				B35E68192F91778600FF8ABA /* SnapSort */,
 				B35E68272F91778900FF8ABA /* SnapSortTests */,
 				B35E68312F91778A00FF8ABA /* SnapSortUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B309AAB12F92DFBF0033EA82 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
